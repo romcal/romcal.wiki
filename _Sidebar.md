@@ -10,6 +10,6 @@
    <!-- <summary><a href="contribution/Contribution">Contribution</a></summary> -->
    <summary>Contribution</summary>
    <ul>
-      <li><a href="Contributors-guide">Contributor’s Guide</a></li>
+      <li><a href="Contributor’s-guide">Contributor’s guide</a></li>
    </ul>
 </details>
