@@ -1,0 +1,2 @@
+1. Source language is American English (`en`).
+2. Comments in the codebase, (code and user) documentation, other text files should be primarily written in American English. If needed, one can translate these file (e.g. `README.md`) to other languages by appending country code to filename before file extension (e.g. `README.fr.md` or `README.en-GB.md`).
